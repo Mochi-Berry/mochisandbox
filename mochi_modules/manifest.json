@@ -21,6 +21,7 @@
     "src/mochisandbox.c"
   ],
   "headers": [
+    "include/mochisandbox.h",
     "include/mochisandbox_abi.h"
   ]
 }
